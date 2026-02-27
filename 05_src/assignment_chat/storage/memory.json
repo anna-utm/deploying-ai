@@ -1,0 +1,226 @@
+{
+  "last_service_choice": "Weather (API)",
+  "last_question": "what is the document about?",
+  "logs": {
+    "semantic": [
+      {
+        "ts": "2026-02-27T01:19:38Z",
+        "service": "semantic",
+        "question": "probationary period",
+        "answer": " In the provided context, a probationary period refers to the first six months of active employment for an employee at the University in a staff-appointed position [1]. During this period, an employee can be terminated at any time without needing just cause. Additionally, there is no jurisdiction for an arbitrator to provide any remedy in case of the discharge of a probationary employee unless the discharge was discriminatory, arbitrary, or made in bad faith [1].\n\n\n**Sources**:\n[1] USW-SA-Collective-Agreement-2020-2021-April-2021-Fully-Signed (pp. 22-22)",
+        "meta": {
+          "elapsed_ms": 25237
+        }
+      },
+      {
+        "ts": "2026-02-27T01:21:50Z",
+        "service": "semantic",
+        "question": "Types of leave",
+        "answer": " In the provided context, there are several types of leaves mentioned:\n\n1. Leaves of absence requested under this article will coincide with the beginning and end of teaching schedules [1, 116-117].\n2. Personal Leave: An employee may request up to four (4) days or up to eight (8) halfdays of paid personal leave in any year. Examples of personal leave include, but are not limited to, care of family members, parent teacher interviews, school trips or concerts, observance of religious holidays, professional appointments, court appearances, moving, supplementing bereavement leave, writing examinations, volunteer activities, and attending to emergency situations [1, 116-117].\n3. For election to Mayor or Chairman of City/Town/Regional Council: An employee is entitled to fifteen (15) working days of paid personal leave for this purpose [2, 40].\n\n\n**Sources**:\n[1] USW-SA-Collective-Agreement-2020-2021-April-2021-Fully-Signed (pp. 116-117)\n[2] USW-SA-Collective-Agreement-2020-2021-April-2021-Fully-Signed (pp. 40-40)",
+        "meta": {
+          "elapsed_ms": 56518
+        }
+      },
+      {
+        "ts": "2026-02-27T01:32:14Z",
+        "service": "semantic",
+        "question": "grievance",
+        "answer": " In the provided context, a \"grievance\" is a formal complaint made by an individual employee or the Union alleging a violation of certain articles in the Collective Agreement between the University and the Union. The procedure for filing a grievance varies depending on the article being violated. For example, individual grievances alleging a violation of Article 12:04 (Job Posting) should be submitted following the grievance procedure to the department of the posted position [1:9:09]. Grievances alleging sexual harassment or sexual violence should be filed at Step 3 [2:3:05]. The time limit for making a report or filing a grievance alleging sexual harassment or sexual violence is no longer than twelve (12) months after the occurrence of the matter that is the subject of the report/grievance, and the Vice-President, Human Resources & Equity will give a written decision to the Union within sixty (60) working days of receipt of the written grievance [2:3:05]. The procedure for filing a grievance includes steps such as submission in writing to the Labour Relations Department, consideration by the department head or designate, and potential escalation to arbitration if the grievance remains unresolved [1:9:09, 3: Failingsatisfactory settlement within the five (5) working day period]. No information relating to the grievor’s personal background or lifestyle shall be admissible during the grievance or arbitration process [2:3:06].\n\n\n**Sources**:\n[1] USW-SA-Collective-Agreement-2020-2021-April-2021-Fully-Signed (pp. 18-19)\n[2] USW-SA-Collective-Agreement-2020-2021-April-2021-Fully-Signed (pp. 9-9)\n[3] USW-SA-Collective-Agreement-2020-2021-April-2021-Fully-Signed (pp. 16-17)",
+        "meta": {
+          "elapsed_ms": 80171
+        }
+      },
+      {
+        "ts": "2026-02-27T16:40:34Z",
+        "service": "semantic",
+        "question": "what is organizational change?",
+        "answer": "I couldn’t find relevant content in the PDF collection.",
+        "meta": {
+          "elapsed_ms": 431
+        }
+      },
+      {
+        "ts": "2026-02-27T16:40:44Z",
+        "service": "semantic",
+        "question": "organizational change",
+        "answer": "I couldn’t find relevant content in the PDF collection.",
+        "meta": {
+          "elapsed_ms": 337
+        }
+      },
+      {
+        "ts": "2026-02-27T16:41:27Z",
+        "service": "semantic",
+        "question": "layoff",
+        "answer": " Organizational change refers to a significant alteration or transformation within an organization. In the context provided, it appears that organizational change is represented by layoffs, which are temporary or indefinite reductions in workforce [1:12:07-12:10]. This change affects employees who may receive notice and compensation as outlined in the collective agreement [1:12:07-12:09]. The Union is also notified of the layoffs, and affected employees are given an opportunity to meet with a Union Representative following the issuance of the notice [1:12:10].\n\n\n**Sources**:\n[1] USW-SA-Collective-Agreement-2020-2021-April-2021-Fully-Signed (pp. 29-30)",
+        "meta": {
+          "elapsed_ms": 37125
+        }
+      },
+      {
+        "ts": "2026-02-27T16:59:45Z",
+        "service": "semantic",
+        "question": "are there benefits?",
+        "answer": "I couldn’t find relevant content in the PDF collection.",
+        "meta": {
+          "elapsed_ms": 411
+        }
+      },
+      {
+        "ts": "2026-02-27T16:59:50Z",
+        "service": "semantic",
+        "question": "benefits",
+        "answer": "I couldn’t find relevant content in the PDF collection.",
+        "meta": {
+          "elapsed_ms": 326
+        }
+      },
+      {
+        "ts": "2026-02-27T16:59:57Z",
+        "service": "semantic",
+        "question": "layoffs",
+        "answer": "I couldn’t find relevant content in the PDF collection.",
+        "meta": {
+          "elapsed_ms": 351
+        }
+      },
+      {
+        "ts": "2026-02-27T17:00:42Z",
+        "service": "semantic",
+        "question": "overtime",
+        "answer": " Based on the provided context from the USW-SA Collective Agreement 2020-2021, it appears that flexible work arrangements (such as flexible hours, a compressed work week, or working from home) may not be suitable in some work units and positions, and are not considered to trigger overtime. Overtime must be authorized in writing in advance by an employee's immediate supervisor [n]. Additionally, each Department should establish a process for overtime approval in exceptional circumstances where the requirement for overtime arises due to urgent or unforeseen events and the employee's immediate supervisor is unavailable to authorize the overtime.\n\n\n**Sources**:\n[1] USW-SA-Collective-Agreement-2020-2021-April-2021-Fully-Signed (pp. 52-52) — [open](file:///C:/Users/mozharov/ai/deploying-ai/05_src/assignment_chat/data/USW-SA-Collective-Agreement-2020-2021-April-2021-Fully-Signed.pdf#page=52)",
+        "meta": {
+          "elapsed_ms": 31865
+        }
+      },
+      {
+        "ts": "2026-02-27T17:10:03Z",
+        "service": "semantic",
+        "question": "organizational change",
+        "answer": "I couldn’t find relevant content in the PDF collection.",
+        "meta": {
+          "elapsed_ms": 413
+        }
+      },
+      {
+        "ts": "2026-02-27T17:11:19Z",
+        "service": "semantic",
+        "question": "layoff",
+        "answer": " In the provided context from the USW-SA Collective Agreement for 2020-2021, it is stated that there are two types of layoffs: temporary (up to 13 weeks) and indefinite (more than 13 weeks). For a temporary layoff, employees will receive at least two weeks' notice or pay in lieu thereof, or a combination of both [n]. In the case of an indefinite layoff, employees will be given at least twelve weeks’ notice in writing, or pay in lieu thereof, or a combination of both. Additionally, if an employee requests it within two weeks after receiving the layoff notice, they can receive a letter of employment stating their start date, job title, and summary of duties for their most recently held position [n]. The Union will be notified one week in advance of any employees slated for lay off and the expected duration [n]. Lastly, employees who are indefinitely laid off have the following options: they can choose to take a leave of absence without pay, apply for other positions within the University, or accept a severance package [n].\n\n\n**Sources**:\n[1] USW-SA-Collective-Agreement-2020-2021-April-2021-Fully-Signed (pp. 29-30)",
+        "meta": {
+          "elapsed_ms": 44087
+        }
+      },
+      {
+        "ts": "2026-02-27T17:23:27Z",
+        "service": "semantic",
+        "question": "organizational change",
+        "answer": " The provided context discusses organizational change within a specific organization, as outlined in their collective agreement. In case of elimination of positions or involuntary reduction in appointment due to budget cuts, departmental reorganizations, or introduction of new technology, the University is required to provide preliminary information to the Union and give at least six weeks notice to affected employees [1]. If an employee accepts a reduced appointment during an involuntary reduction, they will not be eligible for layoff provisions [1]. However, this rule does not apply if there is a reduction or elimination of research funding that results in the reduced or eliminated core duties no longer being done by any member of the bargaining unit in the Principal Investigator’s research program [1].\n\n\n**Sources**:\n[1] USW-SA-Collective-Agreement-2020-2021-April-2021-Fully-Signed (pp. 24-25)\n[2] USW-SA-Collective-Agreement-2020-2021-April-2021-Fully-Signed (pp. 26-27)\n[3] USW-SA-Collective-Agreement-2020-2021-April-2021-Fully-Signed (pp. 26-27)\n[4] USW-SA-Collective-Agreement-2020-2021-April-2021-Fully-Signed (pp. 24-25)\n[5] USW-SA-Collective-Agreement-2020-2021-April-2021-Fully-Signed (pp. 27-27)",
+        "meta": {
+          "elapsed_ms": 61842
+        }
+      },
+      {
+        "ts": "2026-02-27T17:29:49Z",
+        "service": "semantic",
+        "question": "paid leaves",
+        "answer": "I couldn’t find relevant content in the PDF collection.",
+        "meta": {
+          "elapsed_ms": 824
+        }
+      },
+      {
+        "ts": "2026-02-27T17:30:59Z",
+        "service": "semantic",
+        "question": "types of leave",
+        "answer": " Based on the provided context from the USW-SA Collective Agreement 2020-2021 April 2021 Fully Signed [1], there are several types of leave mentioned:\n\n1. Leaves of absence requested under this article will coincide with the beginning and end of teaching schedules. [1]\n2. Personal Leave: This type of leave can be up to four (4) days or up to eight (8) halfdays in any year, and it is not intended for extending vacation or long weekends. Examples of personal leave include, but are not limited to, care of family members, parent teacher interviews, school trips or concerts, observance of religious holidays, professional appointments, court appearances, moving, supplementing bereavement leave, writing examinations, volunteer activities, and attending to emergency situations. [1]\n3. For election to Mayor or Chairman of City/Town/Regional Council – fifteen (15) working days. Such leave need not be taken on consecutive days. [2]\n\n\n**Sources**:\n[1] USW-SA-Collective-Agreement-2020-2021-April-2021-Fully-Signed (pp. 116-117)\n[2] USW-SA-Collective-Agreement-2020-2021-April-2021-Fully-Signed (pp. 40-40)",
+        "meta": {
+          "elapsed_ms": 55785
+        }
+      },
+      {
+        "ts": "2026-02-27T17:32:08Z",
+        "service": "semantic",
+        "question": "what is the document about?",
+        "answer": "I couldn’t find relevant content in the PDF collection.",
+        "meta": {
+          "elapsed_ms": 782
+        }
+      }
+    ],
+    "weather": [
+      {
+        "ts": "2026-02-27T17:58:19Z",
+        "service": "weather",
+        "question": "weather in Toronto",
+        "answer": "Weather in **Toronto, Ontario, Canada** right now: partly cloudy. Temperature **1.5°C** (feels like **-2.2°C**). Humidity **80%**. Wind **9.4 km/h**.",
+        "meta": {}
+      },
+      {
+        "ts": "2026-02-27T17:58:41Z",
+        "service": "weather",
+        "question": "weather in Moscow",
+        "answer": "I couldn’t reach the weather service just now. Please try again in a moment or provide coordinates to retry.",
+        "meta": {}
+      },
+      {
+        "ts": "2026-02-27T17:59:03Z",
+        "service": "weather",
+        "question": "weather in Los Angeles",
+        "answer": "I couldn’t reach the weather service just now. Please try again in a moment or provide coordinates to retry.",
+        "meta": {}
+      },
+      {
+        "ts": "2026-02-27T18:00:09Z",
+        "service": "weather",
+        "question": "weather in Thunder Bay",
+        "answer": "Weather in **Thunder Bay, Ontario, Canada** right now: overcast. Temperature **-1.9°C** (feels like **-4.9°C**). Humidity **98%**. Wind **4.0 km/h**. Tip: bundle up.",
+        "meta": {}
+      },
+      {
+        "ts": "2026-02-27T18:00:32Z",
+        "service": "weather",
+        "question": "weather in Ulan-Ude",
+        "answer": "Weather in **Ulan-Ude, Buryatiya Republic, Russia** right now: clear sky. Temperature **-24.7°C** (feels like **-29.4°C**). Humidity **72%**. Wind **4.2 km/h**. Tip: bundle up.",
+        "meta": {}
+      },
+      {
+        "ts": "2026-02-27T18:00:41Z",
+        "service": "weather",
+        "question": "weather in Moscow",
+        "answer": "Weather in **Moscow, Moscow, Russia** right now: overcast. Temperature **-1.9°C** (feels like **-6.1°C**). Humidity **83%**. Wind **10.5 km/h**. Tip: bundle up.",
+        "meta": {}
+      },
+      {
+        "ts": "2026-02-27T18:00:55Z",
+        "service": "weather",
+        "question": "weather in San Francisco",
+        "answer": "Weather in **San Francisco, California, United States** right now: overcast. Temperature **16.6°C** (feels like **17.4°C**). Humidity **92%**. Wind **6.4 km/h**.",
+        "meta": {}
+      }
+    ],
+    "web": [
+      {
+        "ts": "2026-02-27T17:59:23Z",
+        "service": "web",
+        "question": "Canada",
+        "answer": "**Canada — quick take:** Canada is a country in North America. Its ten provinces and three territories extend from the Atlantic Ocean to the Pacific Ocean and northward into the Arctic Ocean, making it the second-largest country by total area, with the longest coastline of any country. Its border with the United States is the longest international land border. The country is characterized by a wide range of both meteorologic and geological regions. With a population of over 41 million, it has widely varying population densities, with the majority residing in its urban areas and large areas being sparsely populated. Its capital is Ottawa and its three largest metropolitan areas are Toronto, Montreal, and Vancouver.\n\n- Source: Wikipedia (summary endpoint)\n- Exact-title fast path.",
+        "meta": {}
+      },
+      {
+        "ts": "2026-02-27T17:59:30Z",
+        "service": "web",
+        "question": "Russia",
+        "answer": "**Russia — quick take:** Russia, or the Russian Federation, is a country in Eastern Europe and North Asia. It is the largest country in the world, spanning eleven time zones and sharing land borders with fourteen countries. With a population of over 140 million, Russia is the most populous country in Europe and the ninth-most populous in the world. It is a highly urbanised country, with sixteen of its urban areas having more than 1 million inhabitants. Moscow, the most populous metropolitan area in Europe, is the capital and largest city of Russia, while Saint Petersburg is its second-largest city and a major cultural centre.\n\n- Source: Wikipedia (summary endpoint)\n- Exact-title fast path.",
+        "meta": {}
+      },
+      {
+        "ts": "2026-02-27T17:59:41Z",
+        "service": "web",
+        "question": "Donald Trump",
+        "answer": "**Donald Trump — quick take:** Donald John Trump is an American politician, media personality, and businessman who is the 47th president of the United States. A member of the Republican Party, he served as the 45th president from 2017 to 2021.\n\n- Source: Wikipedia (summary endpoint)\n- Direct title fetch.",
+        "meta": {}
+      }
+    ]
+  }
+}
